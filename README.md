@@ -21,6 +21,7 @@
 <table>
   <thead><tr><th>Project</th><th>它解决什么</th><th>入口</th></tr></thead>
   <tbody>
+    <tr><td>🖼️ <a href="https://github.com/FengLi-AI/AIGC-Frame-Studio"><strong>Frame Studio</strong></a></td><td>面向展陈与广告设计团队的 AI 设计工作台。设计师可将白模转为展厅效果图、制作海报主视觉，在无限画布上对比和精修方案，并将参考图、提示词和参数存为团队模板。</td><td><a href="https://github.com/FengLi-AI/AIGC-Frame-Studio">查看项目 ↗</a></td></tr>
     <tr><td>🧭 <a href="https://github.com/FengLi-AI/InTeam"><strong>InTeam</strong></a></td><td>面向中小企业的企业知识问答与办公任务 Agent，支持 RAG 知识问答与预置企划/方案/报价单工作流；自主检索资料、生成材料，关键行动由用户确认。</td><td><a href="https://github.com/FengLi-AI/InTeam">查看项目 ↗</a></td></tr>
     <tr><td>🌱 <a href="https://github.com/FengLi-AI/JotBloom-Notch-Assistant"><strong>萌生｜JotBloom</strong></a></td><td>住在 Mac 屏幕顶部的免费开源个人助手：理解目标、确认计划，派给本机 Codex 并监督纠偏，重要问题交给你决定；也能记录灵感、回看剪贴板和复用提示词。</td><td><a href="https://fengli-ai.github.io/JotBloom-Notch-Assistant/">访问官网 ↗</a></td></tr>
     <tr><td>🎨 <a href="https://github.com/FengLi-AI/create-article-visuals"><strong>create-article-visuals</strong></a></td><td>为多平台文章策划、生成、检查与导出头图、正文配图和知识卡片。</td><td><a href="https://github.com/FengLi-AI/create-article-visuals">查看项目 ↗</a></td></tr>

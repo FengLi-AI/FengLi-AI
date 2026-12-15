@@ -1,6 +1,4 @@
-<a href="https://fengli-ai.github.io/"><img src="assets/profile-light.svg?v=product-v2-zh" width="100%" alt="FengLi — AI × Product Thinking。等距产品工作台与循环滚动的产品方法、AI 能力。点击访问个人网站。" /></a>
-
-<p align="center"><sub>点击上方 Signal Board，进入我的个人网站</sub></p>
+<p align="center"><a href="https://fengli-ai.github.io/"><img align="top" src="assets/profile-f01.svg" width="100%" alt="FengLi · 从视觉设计出发，我把 AI 带进设计师的画布、团队的文档和自己的桌面。点击访问个人网站。" /></a><br><a href="https://github.com/FengLi-AI/AIGC-Frame-Studio"><img align="top" src="assets/frame.svg" width="35%" alt="Frame Studio · AI 图像生产平台 · 查看 GitHub 仓库" /></a><a href="https://github.com/FengLi-AI/InTeam"><img align="top" src="assets/inteam.svg" width="32%" alt="InTeam · 企业问答与办公 Agent · 查看 GitHub 仓库" /></a><a href="https://github.com/FengLi-AI/JotBloom-Notch-Assistant"><img align="top" src="assets/jotbloom.svg" width="33%" alt="JotBloom · Mac 桌面 AI 助手 · 查看 GitHub 仓库" /></a></p>
 
 <h2>👋 关注 AI，也关注 AI 背后的人。</h2>
 
